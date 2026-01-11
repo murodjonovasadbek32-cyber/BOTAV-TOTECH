@@ -1,0 +1,38 @@
+{
+    "8380475777": {
+        "has_photo": true,
+        "has_rating": true,
+        "waiting_for": null,
+        "phone_number": "998700598819",
+        "first_name": "\u269c\ufe0f\ud835\udcd0\ud835\udcfc\ud835\udcea\ud835\udced\ud835\udceb\ud835\udcee\ud835\udcf4_\ud835\udcfc\ud835\udcf1\ud835\udcee\ud835\udd02\ud835\udd01\u269c\ufe0f",
+        "last_name": null,
+        "username": "azam99ksk",
+        "photo_status": "confirmed",
+        "rating_status": "confirmed"
+    },
+    "8551525142": {
+        "has_photo": true,
+        "has_rating": true,
+        "waiting_for": null,
+        "phone_number": "998777298819",
+        "first_name": "Abdulaziz",
+        "last_name": null,
+        "username": null,
+        "photo_status": "confirmed",
+        "rating_status": "confirmed"
+    },
+    "6946915342": {
+        "has_photo": true,
+        "has_rating": true,
+        "waiting_for": null
+    },
+    "8304456741": {
+        "photo_status": "rejected",
+        "rating_status": "rejected",
+        "waiting_for": "photo",
+        "phone_number": "998336150401",
+        "first_name": "Rano",
+        "last_name": "",
+        "username": null
+    }
+}
